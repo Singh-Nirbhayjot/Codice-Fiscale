@@ -1,0 +1,55 @@
+          
+            body{
+                font-family: monospace;
+                font-size: 20px;
+                background-color: gainsboro;
+            }
+
+            #btn{
+                margin:10px;
+                padding: 10px;
+                background-color: chartreuse;
+                color:brown;
+                border-radius: 5px;
+                font-family: monospace;
+                font-size: 20px;
+            }
+            #array{
+              background-color:orange;
+              color:white;
+            }
+                        
+            p{
+              background-color: yellow;
+              color:brown;
+            }
+            
+            fieldset{
+                border-style: outset;
+                border-width: medium;
+            }
+
+
+            table, td, th {
+              border: 1px solid;
+            }
+
+
+            th, td {
+              padding: 10px;
+              text-align: left;
+            }
+
+            table {
+              width: 100%;
+              border-collapse: collapse;
+            }
+
+
+            .insuf{
+                background-color: red;
+                color: white;
+            }
+
+                 
+        
